@@ -1,0 +1,17 @@
+# Ignore tous les fichiers par défaut
+*
+
+# Sauf le README et l'image architecturale principale
+!README.md
+!IAM BASIQUE VS ZERO TRUST.png
+!.gitignore
+
+# Fichiers exclus du repository
+POST LINKEDIN.txt
+*.pdf
+ENFORCE-MFA.png
+OU.png
+RAPPORT.png
+ROTATION.png
+SCP.png
+architecture.png
